@@ -104,3 +104,33 @@
 
 /* Home (VI): Skills Scan tabs — left-align copy (justify leaves gaps in Vietnamese) */
 .products-demo_wrap .tabbed-content_content-wrap > .u-body-text p { text-align: left !important; }
+
+/* Home: FUNiX skills-scan visual (rebuilt in VI over the original gradient) */
+.funix-scan-visual { position: relative; width: 100%; aspect-ratio: 1 / 1; border-radius: 16px; overflow: hidden; container-type: inline-size; background: #13163a; }
+.funix-scan-bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.funix-scan-card { position: absolute; left: 7.4%; top: 20%; width: 84.4%; height: 60.6%; display: flex; border-radius: 1.6cqw; overflow: hidden; background: #fff; box-shadow: 0 0 0 1.2cqw rgba(255,255,255,.35); font-family: var(--funix-copy-font, Arial, sans-serif); color: #232220; }
+.funix-scan-main { flex: 1 1 69%; position: relative; padding: 3.6cqw 4.4cqw; }
+.funix-scan-top { display: flex; justify-content: space-between; align-items: center; }
+.funix-scan-top img { height: 3.4cqw; width: auto; }
+.funix-scan-live { font: 500 1.25cqw/1 ui-monospace, monospace; letter-spacing: .08em; text-transform: uppercase; color: #383633; display: flex; align-items: center; gap: .8cqw; }
+.funix-scan-live::before { content: ""; width: .9cqw; height: .9cqw; border-radius: 50%; background: #d6ee40; }
+.funix-scan-q { margin: 9cqw 0 0; font: 400 3.5cqw/1.15 Georgia, "Times New Roman", serif; letter-spacing: -.01em; }
+.funix-scan-a { margin: 3cqw 0 0 7cqw; padding: 2cqw 2.2cqw; border-radius: 1.4cqw; background: #efeadf; font-size: 1.6cqw; line-height: 1.45; }
+.funix-scan-meta { margin-top: 1.4cqw; display: flex; justify-content: flex-end; align-items: center; gap: .35cqw; font: 500 1.15cqw/1 ui-monospace, monospace; letter-spacing: .06em; text-transform: uppercase; color: #383633; }
+.funix-scan-meta i { display: inline-block; width: .25cqw; height: 1.8cqw; background: #232220; border-radius: 1px; }
+.funix-scan-meta i:nth-child(odd) { height: 1cqw; }
+.funix-scan-btn { position: absolute; left: 50%; bottom: 5.5cqw; transform: translateX(-50%); padding: 1.6cqw 3.2cqw; border-radius: 99px; background: #232220; color: #fff; font-size: 1.5cqw; font-weight: 500; white-space: nowrap; }
+.funix-scan-side { flex: 0 0 31%; background: #f1ece2; padding: 3cqw 2cqw; }
+.funix-scan-side-title { margin: 0; font-size: 1.6cqw; font-weight: 500; }
+.funix-scan-side-meta { margin: .8cqw 0 0; font: 500 1.1cqw/1 ui-monospace, monospace; letter-spacing: .08em; text-transform: uppercase; color: #383633; }
+.funix-scan-bar { margin: 2cqw 0 2.4cqw; height: .55cqw; border-radius: 99px; background: #dcd7cc; overflow: hidden; }
+.funix-scan-bar span { display: block; width: 37.5%; height: 100%; background: #1559d6; }
+.funix-scan-side ul { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: .6cqw; }
+.funix-scan-side li { display: flex; align-items: center; gap: 1.2cqw; padding: .9cqw 1cqw; border-radius: .8cqw; font-size: 1.3cqw; color: #232220; }
+.funix-scan-side li span { flex: none; width: 1.1cqw; height: 1.1cqw; border-radius: .3cqw; background: #d9d4c9; }
+.funix-scan-side li.done span { background: #1559d6; }
+.funix-scan-side li.active { background: #fff; }
+.funix-scan-side li.active span { background: #8fb0ef; border-radius: 50%; }
+/* Full-colour logo on light surfaces (global rule inverts it to white) */
+.funix-scan-top img[src$="_funix-logo.png"],
+.products-demo_wrap .tabbed-content_logo img[src$="_funix-logo.png"] { filter: none; }
