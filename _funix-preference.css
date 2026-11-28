@@ -1,0 +1,175 @@
+.funix-language-header {
+  position: relative;
+  z-index: 10;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: .25rem;
+  padding: 0 max(1rem, env(safe-area-inset-right));
+  background: #171916;
+  color: #fff;
+  border-bottom: 1px solid #393b36;
+  font: 600 14px/1.25 system-ui, sans-serif;
+}
+.funix-language-header :is(a, button) {
+  display: grid;
+  place-items: center;
+  flex: 0 0 auto;
+  min-width: 44px;
+  min-height: 44px;
+  padding: .25rem;
+  border: 0;
+  border-radius: .5rem;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  text-decoration: none;
+  cursor: pointer;
+}
+.funix-language-header [aria-current="page"] {
+  background: #fff;
+  color: #171916;
+}
+.funix-language-header :focus-visible {
+  outline: 2px solid #385be9;
+  outline-offset: 1px;
+}
+.funix-language-status {
+  margin-inline-end: .5rem;
+  font-weight: 400;
+}
+
+/* Keep the logo monochrome without changing the surrounding banner. */
+:where(.logo_svg, .footer-logo):has(> img[src$="_funix-logo.png"]) {
+  background-color: #000;
+  border-radius: 6px;
+  box-shadow: inset 0 0 0 1px rgb(255 255 255 / 16%);
+}
+:where(.logo_svg, .footer-logo) > img[src$="_funix-logo.png"] {
+  box-sizing: border-box;
+  padding: 4px 7px;
+  object-fit: contain;
+}
+.logo_svg.is-icon > img[src$="_funix-logo.png"] {
+  padding-inline: 3px;
+}
+img[src$="_funix-logo.png"] {
+  filter: brightness(0) invert(1);
+}
+
+/* Shared type system for English and Vietnamese. */
+:root {
+  --funi-font: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+/* Let legacy components and the sales section share the same font stack. */
+html body {
+  --_typography-primitives---family--primary-family: var(--funi-font);
+  --_typography-primitives---family--display-serif: var(--funi-font);
+}
+html body,
+body .funix-language-header {
+  font-family: var(--funi-font);
+}
+body :is(h1, h2, h3, h4, h5, h6, p, label, input, textarea, select, button),
+body :is(.nav_menu, .button_wrap, .footer_wrap) {
+  font-family: var(--funi-font);
+}
+body :is(h1, h2, h3) {
+  letter-spacing: -.025em;
+}
+body :is(h1, h2, h3):lang(vi) {
+  line-height: 1.16;
+  letter-spacing: -.018em;
+}
+body .w-richtext p {
+  line-height: 1.58;
+}
+body :is(a, button, input, textarea, select):focus-visible {
+  outline: 2px solid #357eea;
+  outline-offset: 3px;
+}
+
+/* Keep the wordmark inside its black badge without changing the nav layout. */
+.nav_logo-link .logo_svg:has(> img[src$="_funix-logo.png"]) {
+  height: auto;
+  box-shadow: none;
+}
+.nav_logo-link .logo_svg > img[src$="_funix-logo.png"] {
+  height: 36px !important;
+  width: 100%;
+  margin-inline: auto;
+  padding: 3px 8px;
+  object-view-box: inset(16% 9% 20% 10%);
+}
+
+/* The standalone landing pages share the same header markup. */
+header:has(> .wrap.top > a > img[src$="_funix-logo.png"]) {
+  background: #121411;
+  color: #fff;
+  border-bottom: 1px solid #393b36;
+}
+header > .wrap.top:has(> a > img[src$="_funix-logo.png"]) {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  gap: 0 clamp(.75rem, 3vw, 2rem);
+  align-items: center;
+  min-height: 64px;
+  padding-block: 0;
+}
+header > .top > a:has(> img[src$="_funix-logo.png"]) {
+  display: flex;
+  align-items: center;
+  min-height: 48px;
+}
+header > .top > a > img[src$="_funix-logo.png"] {
+  width: 112px;
+  height: 46px;
+  object-fit: contain;
+  object-view-box: inset(16% 9% 20% 10%);
+}
+header > .top > .links {
+  justify-content: flex-end;
+  gap: 0 clamp(.75rem, 2vw, 1.5rem);
+}
+header > .top > .links > a:not([hidden]) {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: inherit;
+  text-decoration: none;
+}
+header > .top > .links > a:hover {
+  text-decoration: underline;
+}
+header > .top > .funix-language-header {
+  padding: 0;
+  border: 0;
+  background: transparent;
+}
+@media (max-width: 540px) {
+  header > .wrap.top:has(> a > img[src$="_funix-logo.png"]) {
+    grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-rows: 56px auto;
+  }
+  header > .top > .links {
+    grid-column: 1 / -1;
+    grid-row: 2;
+    justify-content: flex-start;
+    border-top: 1px solid #393b36;
+  }
+  header > .top > .funix-language-header {
+    grid-column: 2;
+    grid-row: 1;
+  }
+}
+.home-hero_content .heading_wrap h1:lang(vi) {
+  font-size: clamp(2.25rem, 6.25vw, 5.5rem);
+  line-height: 1.12;
+  text-wrap: balance;
+}
+
+/* Keep the Vietnamese hero and sales copy on the shared type stack. */
+html body .heading_wrap :is(h1, h2, h3),
+html body .sales-flow :is(h2, h3, p, label, span, a, button, output) {
+  font-family: var(--funi-font) !important;
+}

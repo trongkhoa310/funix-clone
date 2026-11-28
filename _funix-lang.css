@@ -1,0 +1,38 @@
+.funix-lang {
+  position: fixed;
+  z-index: 9999;
+  inset-inline-end: max(1rem, env(safe-area-inset-right));
+  inset-block-end: max(1.25rem, env(safe-area-inset-bottom));
+  display: flex;
+  gap: .125rem;
+  padding: .25rem;
+  background: #fff;
+  border: 1px solid #d6d9e3;
+  border-radius: 999px;
+  box-shadow: 0 2px 16px #202a4030;
+  font: 600 14px/1 system-ui, sans-serif;
+}
+.funix-lang a {
+  display: grid;
+  place-items: center;
+  min-width: 44px;
+  min-height: 44px;
+  padding: .25rem;
+  color: #14213d;
+  text-decoration: none;
+  border-radius: 999px;
+}
+.funix-lang a[aria-current="page"] {
+  color: #fff;
+  background: #14213d;
+}
+.funix-lang a:focus-visible {
+  outline: 2px solid #385be9;
+  outline-offset: 1px;
+}
+html[lang="vi"] body {
+  font-family: Arial, sans-serif;
+}
+html[lang="vi"] :is(h1,h2,h3,h4,h5,h6,p,a,label,button,input,select,textarea) {
+  font-family: Arial, sans-serif;
+}

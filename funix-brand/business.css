@@ -1,0 +1,39 @@
+:root {
+  --funix-blue: #0d7dfc;
+  --funix-action: #0864cc;
+  --funix-navy: #1d293f;
+  --funix-ink: #212529;
+  --funix-surface: #f8f9fc;
+  --funix-tint: #e9f7fe;
+  --_typography-primitives---family--primary-family: Inter, Arial, sans-serif;
+  --_typography-primitives---family--secondary-family: Inter, Arial, sans-serif;
+  --_typography-primitives---family--display-sans: Inter, Arial, sans-serif;
+  --_typography-primitives---family--display-serif: Inter, Arial, sans-serif;
+  --_colour-primitives---brand--core--primary: var(--funix-blue);
+  --_colour-primitives---brand--core--primary-dark-white-bg: var(--funix-action);
+  --_colour-primitives---brand--core--secondary: var(--funix-action);
+  --_colour-primitives---brand--core--parchment: var(--funix-surface);
+  --_colour-primitives---neutral--new--900: var(--funix-navy);
+  --_colour-primitives---neutral--new--1000: #142036;
+}
+body { background-color: #fff; color: var(--funix-ink); font-family: Inter, Arial, sans-serif; }
+.heading-standalone_wrap a.funix-home-cta:not(.funix-secondary-cta),
+a.button_wrap[data-wf--element-button--style-style="primary"] {
+  --button-primary--primary-content-idle: #fff;
+  --button-primary--primary-content-hover: #fff;
+  --button-primary--primary-bg-idle: var(--funix-action);
+  --button-primary--primary-bg-hover: #0754ad;
+}
+.heading-standalone_wrap a.funix-home-cta:not(.funix-secondary-cta) { background: var(--funix-action); color: #fff; }
+.heading-standalone_wrap a.funix-home-cta:not(.funix-secondary-cta):hover { background: #0754ad; }
+.heading-standalone_wrap a.funix-secondary-cta { color: var(--funix-action); }
+.tabbed-content_link.is-active { color: #fff; background-color: var(--funix-action); }
+.funix-proof-grid article { background-color: var(--funix-surface); }
+.funix-proof a, .new-text-media_text a { color: var(--funix-action); }
+.theme-wrapper_wrap .new-text-media_text a { color: inherit; }
+.funix-language-header [aria-current="page"] { background-color: var(--funix-action); color: #fff; }
+body :is(h1,h2,h3,h4,p,button,.nav_link,.button_wrap,.eyebrow_text) {
+  font-family: Inter, Arial, sans-serif !important;
+}
+
+html:root { --funi-font: Inter, Arial, sans-serif; }

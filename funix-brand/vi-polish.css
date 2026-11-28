@@ -1,0 +1,67 @@
+html:root { --funi-font: Inter, Arial, sans-serif; }
+body :is(.mega_nav-link-header,.card-full_content,.card-article_content,.footer_wrap,.nav_wrap,.programme-card_wrap,.button_wrap,.u-text-style-eyebrow) { font-family: var(--funi-font); }
+.page-wrapper :is(h1,h2,h3) { text-wrap: balance; overflow-wrap: break-word; }
+.page-wrapper :is(.new-text-media_text,.u-body-text p,.funix-proof-grid p) { text-wrap: pretty; }
+#chon-lo-trinh { padding-block: clamp(32px,5vw,72px); }
+#chon-lo-trinh > .section-padding_wrap { display: none; }
+#chon-lo-trinh .heading-lockup_wrap {
+  display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1.3fr);
+  align-items: start; gap: clamp(22px,5vw,72px);
+}
+#chon-lo-trinh :is(.heading-lockup_body,.heading-lockup_heading) {
+  grid-area: auto; align-self: start; margin: 0; width: 100%; min-width: 0;
+}
+#chon-lo-trinh h2 { margin: 0; font-size: clamp(28px,3.5vw,50px); line-height: 1.15; }
+#chon-lo-trinh .w-richtext { font-size: 16px; line-height: 1.6; }
+#chon-lo-trinh .w-richtext p { margin: 0; }
+#chon-lo-trinh h3 { margin: 16px 0 4px; font-size: 17px; line-height: 1.4; text-wrap: pretty; }
+@media (max-width:767px) {
+  #chon-lo-trinh .heading-lockup_wrap { grid-template-columns: minmax(0,1fr); }
+  .page-wrapper :is(.new-text-media_text,.u-body-text p,.funix-proof-grid p) { text-align: start; }
+}
+
+/* Use a tighter display rhythm while leaving room for Vietnamese accents. */
+.page-wrapper :is(h1, h2, h3),
+.page-wrapper .heading_wrap :is(h1, h2, h3) {
+  line-height: 1.08;
+  letter-spacing: -0.02em;
+}
+.page-wrapper :is(.heading-lockup_body, .tabbed-content_wrap, .new-text-media_text) p {
+  line-height: 1.28;
+}
+.page-wrapper .heading-standalone_wrap .heading-lockup_body .u-body-text p {
+  font-size: clamp(20px, 1.67vw, 24px);
+  line-height: 1.24;
+}
+
+#funix-learner-hero .heading_wrap h1 {
+  font-size: clamp(2.5rem, 6.75vw, 6rem);
+  line-height: 1.08;
+}
+:is(#ket-noi-nghe-nghiep,#ket-qua-funix) .heading_wrap h2 {
+  font-size: clamp(1.875rem, 3.5vw, 3rem);
+  line-height: 1.1;
+}
+:is(#ket-noi-nghe-nghiep,#ket-qua-funix) .stat-card_layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 0.75rem 1.75rem;
+}
+:is(#ket-noi-nghe-nghiep,#ket-qua-funix) .stat-card_stat {
+  font-size: clamp(1.375rem, 2.6vw, 2.375rem);
+  line-height: 1.12;
+  letter-spacing: -0.02em;
+}
+:is(#ket-noi-nghe-nghiep,#ket-qua-funix) .stat-card_layout .u-body-text {
+  width: auto;
+  max-width: none;
+  text-align: start;
+}
+:is(#ket-noi-nghe-nghiep,#ket-qua-funix) .stat-card_layout .u-body-text p {
+  font-size: clamp(0.9375rem, 1.2vw, 1.0625rem);
+  line-height: 1.4;
+}
+@media (max-width: 767px) {
+  :is(#ket-noi-nghe-nghiep,#ket-qua-funix) .stat-card_layout { grid-template-columns: minmax(0, 1fr); }
+}
