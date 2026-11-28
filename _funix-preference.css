@@ -173,3 +173,28 @@ html body .heading_wrap :is(h1, h2, h3),
 html body .sales-flow :is(h2, h3, p, label, span, a, button, output) {
   font-family: var(--funi-font) !important;
 }
+
+/* EN/VI nằm cùng hàng với menu Webflow (trước nút CTA). */
+.nav_action-container { display: flex; align-items: center; gap: .75rem; }
+body .funix-language-header.is-in-nav {
+  padding: 0;
+  background: transparent;
+  border: 0;
+  color: inherit;
+  gap: .125rem;
+  font-weight: 500;
+}
+body .funix-language-header.is-in-nav :is(a, button) {
+  min-width: 36px;
+  min-height: 36px;
+  border: 1px solid transparent;
+  border-radius: 999px;
+  opacity: .75;
+}
+body .funix-language-header.is-in-nav [aria-current="page"] {
+  background: transparent;
+  color: inherit;
+  border-color: currentColor;
+  opacity: 1;
+}
+body .funix-language-header.is-in-nav .funix-language-status:empty { display: none; }

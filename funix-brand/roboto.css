@@ -1,0 +1,25 @@
+/* FUNiX: Roboto cho toàn site (thay Saans / Ionic Modern / Inter). Nạp SAU mọi CSS khác. */
+@import url("https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,700&display=swap");
+
+html:root {
+  --funix-roboto: "Roboto", Arial, sans-serif;
+  --_typography-primitives---family--primary-family: var(--funix-roboto);
+  --_typography-primitives---family--secondary-family: var(--funix-roboto);
+  --_typography-primitives---family--display-sans: var(--funix-roboto);
+  --_typography-primitives---family--display-serif: var(--funix-roboto);
+  --_typography-tokens---eyebrow--font-family: var(--funix-roboto);
+  --_typography-tokens---h2--font-family: var(--funix-roboto);
+  --_typography-tokens---h3--font-family: var(--funix-roboto);
+  --_typography-tokens---display-serif--font-family: var(--funix-roboto);
+  --funi-font: var(--funix-roboto);
+  --funix-copy-font: var(--funix-roboto);
+  --pd-font-body: var(--funix-roboto);
+  --pd-font-display: var(--funix-roboto);
+  --pd-font-mono: var(--funix-roboto);
+}
+
+/* Bắt mọi khai báo font-family trực tiếp (Saans, Inter, Arial...), trừ icon font của Webflow. */
+html body,
+html body *:not([class*="w-icon"]):not(.w-dropdown-icon):not(.w-icon) {
+  font-family: var(--funix-roboto) !important;
+}

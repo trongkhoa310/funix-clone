@@ -21,7 +21,8 @@
   }
 
   if (vietnamese) remember('vi');
-  if (!vietnamese && preferred === 'vi' && !document.documentElement.hasAttribute('data-funix-url-language')) {
+  // Tắt tự chuyển hướng: link EN/VI luôn mở đúng trang được chọn (VI là trang chính).
+  if (false && !vietnamese && preferred === 'vi' && !document.documentElement.hasAttribute('data-funix-url-language')) {
     const target = alternate('vi');
     if (target && target.href.split('#')[0] !== location.href.split('#')[0]) {
       location.replace(target);
@@ -58,7 +59,12 @@
   const old = document.querySelector('.funix-lang');
   if (old) old.remove();
   const header = document.querySelector('header > .wrap.top:has(> a > img[src$="_funix-logo.png"])');
-  if (header) {
+  // Webflow nav: đặt EN/VI cùng hàng với menu, ngay trước nút CTA.
+  const navActions = document.querySelector('.nav_wrap .nav_action-container');
+  if (navActions) {
+    bar.classList.add('is-in-nav');
+    navActions.prepend(bar);
+  } else if (header) {
     header.append(bar);
     // Keep the server-rendered switch available when JavaScript is disabled.
     const fallback = header.querySelector('.links a[hreflang]');
