@@ -93,3 +93,14 @@
     overflow-wrap: anywhere;
   }
 }
+
+/* Home (VI): match original 2-column layout — eyebrow left, statement right */
+.heading-standalone_wrap.funix-standalone-orig .heading-lockup_body:has(.u-body-text) {
+  grid-column: auto;
+  max-width: none;
+  justify-self: stretch;
+}
+.heading-standalone_wrap.funix-standalone-orig .heading-lockup_body p { text-align: left; }
+
+/* Home (VI): Skills Scan tabs — left-align copy (justify leaves gaps in Vietnamese) */
+.products-demo_wrap .tabbed-content_content-wrap > .u-body-text p { text-align: left !important; }
